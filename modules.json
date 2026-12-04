@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1758,7 +1759,7 @@
       "name": "Değer Baş Harf — dev monogram harfli değerler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1998,7 +1999,7 @@
       "name": "Ekip Mozaik — öne çıkan büyük karo + küçük karolar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2109,7 +2110,7 @@
       "name": "Yorum Sohbet Balonu — mesajlaşma ekranı gibi akan yorumlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2882,7 +2883,7 @@
       "local": "body",
       "desing": {
         "img": "restoran-mekan-1.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Bahçe Lokanta",
@@ -3080,6 +3081,22 @@
           "tr": "İletişim bilgisi henüz eklenmedi.",
           "en": "Contact details have not been added yet.",
           "ar": "لم تتم إضافة بيانات الاتصال بعد."
+        },
+        "stil": "ikon-serit",
+        "callText": {
+          "tr": "Pzt–Paz 09:00 – 22:00",
+          "en": "Mon–Sun 09:00 – 22:00",
+          "ar": "الاثنين–الأحد 09:00 – 22:00"
+        },
+        "waMessage": {
+          "tr": "Merhaba, Bahçe Lokanta ile iletişime geçmek istiyorum.",
+          "en": "Hello, I would like to get in touch with Bahçe Lokanta.",
+          "ar": "مرحبًا، أودّ التواصل مع Bahçe Lokanta."
+        },
+        "mailText": {
+          "tr": "Rezervasyon ve sorularınız için",
+          "en": "For bookings and questions",
+          "ar": "للحجز والاستفسارات"
         }
       },
       "data": [],
@@ -3110,7 +3127,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-text, #111318)",
-        "text": "var(--mx-site-bg, #ffffff)",
+        "text": {
+          "tr": "Tarih, saat ve kişi sayısını bildirin; masanızı ayıralım. Bu demo sitede veri saklanmaz.",
+          "en": "Tell us the date, time and number of guests and we will reserve your table. No data is stored on this demo site.",
+          "ar": "أخبرنا بالتاريخ والوقت وعدد الأشخاص ونحجز لك طاولة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420230103",
