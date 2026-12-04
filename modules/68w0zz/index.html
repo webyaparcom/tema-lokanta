@@ -128,6 +128,13 @@
           if (odak) t[i].focus();
         };
         sec(0);
+        /* 3 Ara 2026 (kırık taraması #9): gizli sekmedeki formun gönder düğmesi tetiklenince tarayıcı zorunlu alanlara odaklanamıyor
+           («An invalid form control … is not focusable», kullanıcı neden gönderilmediğini görmüyor). Gönderim/doğrulama öncesi
+           düğmenin ya da geçersiz alanın paneli gizliyse o sekme açılır; doğrulama iletisi görünür alanda çıkar. */
+        p.forEach((x, j) => {
+          x.querySelectorAll("[type=submit]").forEach((b) => b.addEventListener("click", () => { if (x.hidden) sec(j); }));
+          x.addEventListener("invalid", () => { if (x.hidden) sec(j); }, true);
+        });
         t.forEach((x, i) => {
           x.addEventListener("click", () => sec(i));
           x.addEventListener("keydown", (e) => {

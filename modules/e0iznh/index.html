@@ -38,7 +38,7 @@
   .modulex-alt-gazete-bag:hover { color: --accentInk--; text-decoration: underline; text-underline-offset: 4px; }
   .modulex-alt-gazete-bag[aria-current="page"] { color: --accentInk--; font-weight: 700; }
   .modulex-alt-gazete-logo { display: inline-flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
-  .modulex-alt-gazete-logo img { width: auto; max-height: --logoH--; }
+  .modulex-alt-gazete-logo img { width: auto; height: auto; max-height: --logoH--; object-fit: contain; flex-shrink: 0; }
   .modulex-alt-gazete-ad { font-family: var(--mx-font-heading, inherit); font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
   .modulex-alt-gazete-bbaslik { margin-block-end: 14px; color: --accentInk--; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
   .modulex-alt-gazete-sayfalar, .modulex-alt-gazete-baglantilar, .modulex-alt-gazete-iletisim, .modulex-alt-gazete-yasal { display: grid; gap: 9px; }
@@ -69,12 +69,12 @@
   .modulex-alt-gazete-nl-metin { color: --muted--; }
 
   .modulex-alt-gazete-kunye { display: grid; gap: 10px; padding-block: 18px 14px; margin-block-end: 28px; border-block: 4px double --text--; text-align: center; }
-  .modulex-alt-gazete-manset { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.2rem, 7vw, 5rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+  .modulex-alt-gazete-manset { font-family: var(--mx-font-heading, Georgia, "Times New Roman", serif); font-size: clamp(2.2rem, 7vw, 5rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
   .modulex-alt-gazete-tarih { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding-block-start: 10px; border-block-start: 1px solid --cizgi--; color: --muted--; font-size: 0.85rem; font-style: italic; }
   .modulex-alt-gazete-sutunlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
   .modulex-alt-gazete-sutunlar > .modulex-alt-gazete-blok { padding-inline: 22px; border-inline-start: 1px solid --cizgi--; }
   .modulex-alt-gazete-sutunlar > .modulex-alt-gazete-blok:first-child { padding-inline-start: 0; border-inline-start: 0; }
-  .modulex-alt-gazete-bbaslik { color: --text--; font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; font-style: italic; letter-spacing: 0; text-transform: none; }
+  .modulex-alt-gazete-bbaslik { color: --text--; font-family: var(--mx-font-heading, Georgia, "Times New Roman", serif); font-size: 1.05rem; font-style: italic; letter-spacing: 0; text-transform: none; }
   .modulex-alt-gazete-alt { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; margin-block-start: 32px; padding-block-start: 16px; border-block-start: 2px solid --text--; }
   .modulex-alt-gazete-telif { font-style: italic; }
   @media (max-width: 768px) {

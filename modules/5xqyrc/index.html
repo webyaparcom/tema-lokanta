@@ -82,11 +82,33 @@
       dugmeler[i].hidden = false;
       dugmeler[i].addEventListener("click", function () {
         var b = this;
-        navigator.clipboard.writeText(b.getAttribute("data-ik3-kopya") || "").then(function () {
+        var metin = b.getAttribute("data-ik3-kopya") || "";
+        function tamam() {
           b.setAttribute("data-ik3-ok", "1");
           if (durum) { durum.textContent = ""; durum.textContent = kok.getAttribute("data-ik3-kopyalandi") || ""; }
           setTimeout(function () { b.removeAttribute("data-ik3-ok"); }, 1600);
-        });
+        }
+        /* 3 Ara 2026 (kırık taraması #8): pano izni reddedilince (izin politikası / iframe / tarayıcı ayarı) writeText sözü
+           yakalanmıyordu → «Uncaught (in promise) Write permission denied». Yedek: geçici textarea + execCommand("copy");
+           o da olmazsa metni seçili bırakıp durum satırında göster (kullanıcı elle kopyalar). */
+        function yedek() {
+          var t = document.createElement("textarea");
+          t.value = metin;
+          t.setAttribute("readonly", "");
+          t.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0";
+          document.body.appendChild(t);
+          t.select();
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+          document.body.removeChild(t);
+          if (ok) { tamam(); return; }
+          if (durum) { durum.textContent = ""; durum.textContent = metin; }
+        }
+        try {
+          navigator.clipboard.writeText(metin).then(tamam, yedek);
+        } catch (e) {
+          yedek();
+        }
       });
     }
   })();
