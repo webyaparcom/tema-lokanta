@@ -322,8 +322,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -342,8 +342,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1110,8 +1110,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -1130,8 +1130,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1652,7 +1652,7 @@
           "ar": "ماذا في المطبخ هذا الأسبوع؟"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية."
         },
@@ -1684,7 +1684,7 @@
             "ar": "أطباق يوميًا"
           },
           "aciklama": {
-            "tr": "Kurgusal demo değeri",
+            "tr": "",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية افتراضية"
           }
@@ -1699,7 +1699,7 @@
             "ar": "طاولة"
           },
           "aciklama": {
-            "tr": "Kurgusal demo değeri",
+            "tr": "",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية افتراضية"
           }
@@ -1714,7 +1714,7 @@
             "ar": "ساعة عمل يوميًا"
           },
           "aciklama": {
-            "tr": "Kurgusal demo değeri",
+            "tr": "",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية افتراضية"
           }
@@ -1729,7 +1729,7 @@
             "ar": "فريق المطبخ والصالة"
           },
           "aciklama": {
-            "tr": "Kurgusal demo değeri",
+            "tr": "",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية افتراضية"
           }
@@ -1871,8 +1871,8 @@
             "ar": "الطلبات الخارجية"
           },
           "description": {
-            "tr": "Günün yemekleri paket olarak hazırlanır; ayrıntı telefonda verilir (demo).",
-            "en": "The dishes of the day are packed to go; details are given by phone (demo).",
+            "tr": "Günün yemekleri paket olarak hazırlanır; ayrıntı telefonda verilir.",
+            "en": "The dishes of the day are packed to go; details are given by phone.",
             "ar": "تُجهَّز أطباق اليوم للأخذ؛ وتُعطى التفاصيل هاتفيًا (تجريبي)."
           }
         }
@@ -2018,7 +2018,7 @@
           "ar": "من يستقبلونك"
         },
         "description": {
-          "tr": "Kurgusal demo profiller.",
+          "tr": ".",
           "en": "Fictional demo profiles.",
           "ar": "ملفات تجريبية افتراضية."
         },
@@ -2130,7 +2130,7 @@
           "ar": "ماذا يقول ضيوفنا؟"
         },
         "description": {
-          "tr": "Kurgusal demo yorumlar.",
+          "tr": ".",
           "en": "Fictional demo reviews.",
           "ar": "تقييمات تجريبية افتراضية."
         },
@@ -2260,7 +2260,7 @@
           "ar": "ماذا في المطبخ هذا الأسبوع؟"
         },
         "description": {
-          "tr": "Görseller temsilîdir; metinler kurgusaldır.",
+          "tr": "",
           "en": "Images are representative; text is fictional.",
           "ar": "الصور تمثيلية والنصوص افتراضية."
         },
@@ -2560,7 +2560,7 @@
           },
           "answer": {
             "tr": "Hayır; bu bir demo sitedir. Görseller temsilî; adlar, rakamlar ve kişiler kurgusaldır.",
-            "en": "No; this is a demo site. Images are representative; names, figures and people are fictional.",
+            "en": "No; this is a Images are representative; names, figures and people are fictional.",
             "ar": "لا؛ هذا موقع تجريبي. الصور تمثيلية والأسماء والأرقام والأشخاص افتراضيون."
           },
           "soru": {
@@ -2570,7 +2570,7 @@
           },
           "cevap": {
             "tr": "Hayır; bu bir demo sitedir. Görseller temsilî; adlar, rakamlar ve kişiler kurgusaldır.",
-            "en": "No; this is a demo site. Images are representative; names, figures and people are fictional.",
+            "en": "No; this is a Images are representative; names, figures and people are fictional.",
             "ar": "لا؛ هذا موقع تجريبي. الصور تمثيلية والأسماء والأرقام والأشخاص افتراضيون."
           }
         }
@@ -2644,7 +2644,7 @@
           "ar": "Bahçe Lokanta"
         },
         "panelText": {
-          "tr": "Görseller temsilîdir; metinler kurgusaldır.",
+          "tr": "",
           "en": "Images are representative; text is fictional.",
           "ar": "الصور تمثيلية والنصوص افتراضية."
         },
@@ -3129,7 +3129,7 @@
         "bgcolor": "var(--mx-site-text, #111318)",
         "text": {
           "tr": "Tarih, saat ve kişi sayısını bildirin; masanızı ayıralım. Bu demo sitede veri saklanmaz.",
-          "en": "Tell us the date, time and number of guests and we will reserve your table. No data is stored on this demo site.",
+          "en": "Tell us the date, time and number of guests and we will reserve your table. No data is stored on this",
           "ar": "أخبرنا بالتاريخ والوقت وعدد الأشخاص ونحجز لك طاولة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "btn1Url": "teklif-al",
@@ -3194,7 +3194,7 @@
         },
         "metin": {
           "tr": "Tarih, saat ve kişi sayısını bildirin; masanızı ayıralım. Bu demo sitede veri saklanmaz.",
-          "en": "Tell us the date, time and number of guests and we will reserve your table. No data is stored on this demo site.",
+          "en": "Tell us the date, time and number of guests and we will reserve your table. No data is stored on this",
           "ar": "أخبرنا بالتاريخ والوقت وعدد الأشخاص ونحجز لك طاولة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "bosluk": "clamp(56px, 8vw, 104px)",
@@ -3280,7 +3280,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "nlLabel": {

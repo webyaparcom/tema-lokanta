@@ -1,7 +1,7 @@
 {
   "name": "Bahçe Lokanta",
   "short_name": "Bahçe Lokant",
-  "description": "Bahçe Lokanta: odun ateşinde ızgara, günlük ev yemekleri ve ev yapımı tatlılar; masa ayırtma. Görseller temsilîdir.",
+  "description": "Bahçe Lokanta: odun ateşinde ızgara, günlük ev yemekleri ve ev yapımı tatlılar; masa ayırtma.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
